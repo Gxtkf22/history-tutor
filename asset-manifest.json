@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/history-tutor/static/css/main.9bc6aa6c.css",
+    "main.js": "/history-tutor/static/js/main.cedae59e.js",
+    "static/js/453.126ac0e0.chunk.js": "/history-tutor/static/js/453.126ac0e0.chunk.js",
+    "index.html": "/history-tutor/index.html",
+    "main.9bc6aa6c.css.map": "/history-tutor/static/css/main.9bc6aa6c.css.map",
+    "main.cedae59e.js.map": "/history-tutor/static/js/main.cedae59e.js.map",
+    "453.126ac0e0.chunk.js.map": "/history-tutor/static/js/453.126ac0e0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9bc6aa6c.css",
+    "static/js/main.cedae59e.js"
+  ]
+}
